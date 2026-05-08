@@ -1,0 +1,7 @@
+{
+  "name": "SMVM Elite Branding",
+  "description": "Sistema de encomendas personalizadas com IA e gestão de entregas.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
