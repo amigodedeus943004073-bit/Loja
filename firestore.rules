@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // All read/writes are handled by the secure backend (firebase-admin)
+    // The backend provides a REST API (/api/orders) with CORS enabled for external access
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
